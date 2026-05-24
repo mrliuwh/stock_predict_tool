@@ -1,4 +1,4 @@
-@@ -62,25 +62,27 @@ class YahooFinance:
+# @@ -62,25 +62,27 @@ class YahooFinance:
         closes = data['chart']['result'][0]['indicators']['quote'][0]['close']
         closes = self._round_of_list(closes)
         lows = data['chart']['result'][0]['indicators']['quote'][0]['low']
